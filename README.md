@@ -1,4 +1,4 @@
-﻿# wacrm â€” CRM Template for WhatsApp
+# wacrm â€” CRM Template for WhatsApp
 
 > Self-hostable CRM template for WhatsAppÂ® â€” shared inbox, contacts,
 > sales pipelines, broadcasts, and no-code automations. Fork it, brand
@@ -173,4 +173,4 @@ rather than here. Details in
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto  - ARCKHÉe
