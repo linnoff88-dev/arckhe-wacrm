@@ -4,7 +4,7 @@ This is a **template repository**, not a collaborative product. The
 expected flow is:
 
 1. **Fork** it to your own GitHub account or organisation.
-2. **Deploy** the fork — see [`docs/`](./docs/README.md).
+2. **Deploy** the fork — see [`docs/`](https://linnoff88-dev.github.io/arckhe-wacrm/).
 3. **Customise** your fork. Rebrand, add the features you need, remove
    the ones you don't, swap hosting, change the schema.
 
@@ -27,7 +27,7 @@ npm run dev
 ```
 
 Full setup (Supabase migrations, WhatsApp Business API, deploy) lives in
-[`docs/`](./docs/README.md).
+[`docs/`](https://linnoff88-dev.github.io/arckhe-wacrm/).
 
 ## Keeping your fork up to date
 
@@ -57,7 +57,7 @@ local / other), and logs will get to a fix fastest.
 ## Reporting security issues
 
 **Do not file security issues publicly.** Follow the private flow in
-[SECURITY.md](./.github/SECURITY.md).
+[SECURITY.md](https://linnoff88-dev.github.io/arckhe-wacrm/).
 
 ## Upstream pull requests
 

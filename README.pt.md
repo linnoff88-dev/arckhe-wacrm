@@ -112,7 +112,7 @@ Key pages:
 
 ## Contributing
 
-This is a template, not a collaborative product — the expected flow is fork → customise → deploy, **not** upstream contribution. Bug reports and security issues are welcome; feature PRs often belong in your fork rather than here. Details in [`CONTRIBUTING.md`](./CONTRIBUTING.md) and [`.github/SECURITY.md`](./.github/SECURITY.md).
+This is a template, not a collaborative product — the expected flow is fork → customise → deploy, **not** upstream contribution. Bug reports and security issues are welcome; feature PRs often belong in your fork rather than here. Details in [`CONTRIBUTING.md`](./CONTRIBUTING.md) and [`.github/SECURITY.md`](https://linnoff88-dev.github.io/arckhe-wacrm/).
 
 ## License
 
