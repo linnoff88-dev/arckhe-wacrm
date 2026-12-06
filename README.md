@@ -1,4 +1,4 @@
-[![arckhe-wacrm — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-wacrm/)
+[![arckhe-wacrm — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-wacrm/guia/)
 
 # wacrm — CRM Template for WhatsApp
 
@@ -167,7 +167,7 @@ fork → customise → deploy, **not** upstream contribution. Bug reports
 and security issues are welcome; feature PRs often belong in your fork
 rather than here. Details in
 [`CONTRIBUTING.md`](./CONTRIBUTING.md) and
-[`.github/SECURITY.md`](https://linnoff88-dev.github.io/arckhe-wacrm/).
+[`.github/SECURITY.md`](https://linnoff88-dev.github.io/arckhe-wacrm/guia/).
 
 ## License
 
